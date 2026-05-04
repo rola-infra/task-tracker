@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task-Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main">
+      <input
+        class="task-input"
+        type="text"
+        placeholder="add a new task"
+        readonly
+      />
+      <button class="btn-add">+</button>
+      <button class="btn-save">save</button>
+
+      <div class="filters">
+        <button class="filter-btn active-filter" data-filter="all">all</button>
+        <button class="filter-btn" data-filter="active">active</button>
+        <button class="filter-btn" data-filter="completed">completed</button>
+      </div>
+
+      <div class="task-list">
+        <ul>
+          <li></li>
+        </ul>
+      </div>
+    </div>
+    <div class="modal">
+      <div class="modal-box">
+        <input class="enter" type="text" placeholder="enter task" />
+        <button class="btn-save-modal">save</button>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
